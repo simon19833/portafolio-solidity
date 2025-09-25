@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Web3 Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900 font-sans">
+  <!-- Header -->
+  <header class="bg-white shadow-md">
+    <div class="max-w-5xl mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-xl font-bold text-indigo-600">Your Name</h1>
+      <nav>
+        <a href="#projects" class="mx-3 hover:text-indigo-600">Projects</a>
+        <a href="#about" class="mx-3 hover:text-indigo-600">About</a>
+        <a href="#contact" class="mx-3 hover:text-indigo-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-5xl mx-auto text-center py-16 px-6">
+    <h2 class="text-3xl font-bold text-gray-800">Solidity Developer</h2>
+    <p class="mt-4 text-lg text-gray-600">
+      I build secure smart contracts, DeFi apps, and Web3 solutions.
+    </p>
+    <a href="#projects" class="mt-6 inline-block bg-indigo-600 text-white px-6 py-3 rounded-lg shadow hover:bg-indigo-700">View My Work</a>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="bg-gray-50 py-16 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h3 class="text-2xl font-bold mb-8 text-gray-800">Projects</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Project Card -->
+        <div class="bg-white rounded-xl shadow p-6">
+          <h4 class="text-xl font-semibold">ERC20 Token</h4>
+          <p class="mt-2 text-gray-600">A custom ERC20 implementation with OpenZeppelin.</p>
+          <a href="https://github.com/yourusername/erc20" class="text-indigo-600 mt-3 inline-block">View Code →</a>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6">
+          <h4 class="text-xl font-semibold">Staking Contract</h4>
+          <p class="mt-2 text-gray-600">Users can stake tokens and earn rewards.</p>
+          <a href="https://github.com/yourusername/staking" class="text-indigo-600 mt-3 inline-block">View Code →</a>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6">
+          <h4 class="text-xl font-semibold">Liquidity Pool Simulator</h4>
+          <p class="mt-2 text-gray-600">A simple dApp that simulates providing liquidity on a DEX.</p>
+          <a href="https://github.com/yourusername/liquidity-pool" class="text-indigo-600 mt-3 inline-block">View Code →</a>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6">
+          <h4 class="text-xl font-semibold">Launchpad dApp</h4>
+          <p class="mt-2 text-gray-600">Investors send ETH, receive project tokens in return.</p>
+          <a href="https://github.com/yourusername/launchpad" class="text-indigo-600 mt-3 inline-block">View Code →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-5xl mx-auto py-16 px-6">
+    <h3 class="text-2xl font-bold mb-4 text-gray-800">About Me</h3>
+    <p class="text-gray-600 leading-relaxed">
+      I’m a blockchain enthusiast with experience in DeFi protocols, smart contract security, and Web3 applications.
+      Currently focused on Solidity development, DeFi architecture, and creating tools that generate real value.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-gray-50 py-16 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h3 class="text-2xl font-bold mb-4 text-gray-800">Contact</h3>
+      <p class="text-gray-600 mb-6">Let’s work together! Reach me at:</p>
+      <a href="mailto:your@email.com" class="bg-indigo-600 text-white px-6 py-3 rounded-lg shadow hover:bg-indigo-700">Email Me</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t mt-10 py-6 text-center text-gray-500">
+    © 2025 Your Name – Solidity Developer
+  </footer>
+</body>
+</html>
